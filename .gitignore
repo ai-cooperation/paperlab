@@ -12,3 +12,17 @@ __pycache__/
 
 /.quarto/
 **/*.quarto_ipynb
+
+# papers/: only the released example cases and the engine experiments are tracked.
+# Everything else under papers/ stays local, because this repository is public
+# and manuscripts under review must not reach it.
+/papers/*
+!/papers/ECG_Transformer_vs_CNN/
+!/papers/multimodal-llm-finance/
+!/papers/llm-earnings-taiwan/
+!/papers/_experiments/
+
+# Course decks, deck generators, and workflow or course planning documents stay local.
+/dist/
+/src/
+/docs/
