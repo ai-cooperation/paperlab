@@ -1,103 +1,83 @@
-# AI Paper Workshop 2026
+# Paper Lab 論文方法學
 
-AI 輔助學術研究全流程工作坊 — 從概念到投稿的完整 PPTX 課程簡報生成系統。
+寫論文，找方法。Paper Lab 是給研究生的論文方法學網站，把論文從選題到審稿回覆拆成 12 個階段，每個階段說明要完成什麼、用什麼工具、怎麼操作、怎麼確認做到位。
 
-## 課程概覽
+網站：<https://paperlab.cooperation.tw>
 
-| 項目 | 內容 |
+這個 repository 是網站的原始碼，推送到 `main` 後自動部署。
+
+## 網站內容
+
+| 區塊 | 內容 | 網址 |
+|------|------|------|
+| 論文方法學 | 12 個階段的完整路徑，從怎麼開始到審稿回覆 | [/phases/](https://paperlab.cooperation.tw/phases/) |
+| 必學技能 | Markdown、Obsidian、Zotero 等基礎工具 | [/tools/](https://paperlab.cooperation.tw/tools/) |
+| 寫作攻略 | 11 篇文章，處理選題、文獻回顧、統計、圖表、退稿等具體問題 | [/blog/](https://paperlab.cooperation.tw/blog/) |
+| 實戰案例 | 8 個領域的完整論文產出 | [/cases/](https://paperlab.cooperation.tw/cases/) |
+| 研究引導 (MCP) | 把 Paper Lab 接到 claude.ai，引導式發想研究題目 | [/mcp/](https://paperlab.cooperation.tw/mcp/) |
+| 引用驗證工具 | 線上檢查引用文獻的書目資料 | [/tools/citation-checker/](https://paperlab.cooperation.tw/tools/citation-checker/) |
+
+### 12 個階段
+
+| 階段 | 主題 |
 |------|------|
-| 課程名稱 | AI-Assisted Research Paper Workshop |
-| 對象 | 研究生、博士生、產學合作研究人員 |
-| 時長 | 兩天，每天 8 小時（含休息） |
-| 等級 | Day 1: L1D2（初階進階）/ Day 2: L2D1（中階入門） |
-| 總投影片數 | 140 頁（Day 1: 67 + Day 2: 73） |
+| P1 | 怎麼開始：題目選擇與研究起點 |
+| P2 | AI 假引用：辨識與避免 AI 產生的假文獻 |
+| P3 | Research Gap：研究缺口怎麼找 |
+| P4 | 論文架構：IMRaD 結構與大綱 |
+| P5 | 實驗設計：baseline 與 ablation 設計 |
+| P6 | 實驗監控：實驗執行與紀錄 |
+| P7 | 統計方法：統計方法怎麼選 |
+| P8 | 寫作卡關：寫不下去怎麼辦 |
+| P9 | 圖表呈現：學術圖表製作 |
+| P10 | 退稿處理：論文被退稿怎麼辦 |
+| P11 | 投稿準備：Cover Letter 與投稿檢查 |
+| P12 | 審稿回覆：Response to Reviewers |
 
-### Day 1 — AI 研究基礎：從概念到文獻（67 slides）
+### 實戰案例
 
-| Session | 時間 | 主題 | 內容 |
-|---------|------|------|------|
-| 開場 | 09:00-09:30 | AI 正在重塑學術研究 | 真實案例：NILM+LLM 論文的 AI 協作歷程 |
-| S1 | 09:30-10:45 | 概念探索與研究方向 | CARE Prompt 框架、Extended Thinking、多輪對話策略 |
-| S2 | 11:00-12:00 | AI 輔助文獻研究 | Zotero/Obsidian 整合、DOI 種子驗證三步法 |
-| S2+ | 13:00-14:30 | 文獻進階 | CrossRef/Semantic Scholar/OpenAlex API、Graph View |
-| S3 | 14:45-16:00 | 研究定位與創新性 | Innovation Positioning、Journal Fit、三層創新框架 |
-| 結尾 | 16:00-17:00 | Day 1 實作 + 總結 | 完成文獻管理系統、Day 2 預習 |
-
-### Day 2 — AI 研究進階：從架構到投稿（73 slides）
-
-| Session | 時間 | 主題 | 內容 |
-|---------|------|------|------|
-| 開場 | 09:00-09:20 | Day 2 總覽 | Phase 4-11 工作流程 |
-| S3 | 09:20-12:00 | 論文架構與實驗規劃 | IMRaD、QMD+YAML、GPU 遠端執行、TG Bot 監控、統計驗證 |
-| S4 | 13:00-14:45 | 論文撰寫系統 | 各章寫作策略、SVG 向量圖、BibTeX、Claude Code + 24 Skills |
-| S5 | 15:00-16:30 | 品質審查與投稿 | 七維度評分、平行 AI 審查、引用驗證、投稿策略 |
-| 結尾 | 16:30-17:00 | 課程總結 | 帶走 research-workspace.zip 完整系統 |
+- LLM × 信用風控：非結構化財報文本與傳統計分卡的比較
+- LLM 顧客分群與傳統 RFM 的比較
+- AI × 盈餘管理：LLM 偵測台灣上市公司財務揭露品質
+- AI × ECG 心律不整：Transformer 與 CNN 架構的系統性比較
+- AI × ESG：台灣上市櫃永續報告書智慧分析
+- LLM 知識追蹤與傳統 KT 模型的基準測試
+- LLM 專利分析與傳統 NLP 的基準測試
+- Multi-modal LLM × 金融決策智慧
 
 ## 目錄結構
 
 ```
-ai-paper-workshop/
-├── README.md              # 本文件
-├── CHANGELOG.md           # 開發歷史
-├── package.json           # Node.js 專案設定
-├── .gitignore
-│
-├── scripts/               # 自動化腳本
-│   └── qa-screenshots.sh  # QA 截圖生成腳本
-│
-└── qa_screenshots/        # QA 驗證截圖（不入 git）
-    ├── day1/              # 67 張 JPG
-    └── day2/              # 73 張 JPG
+├── content/          網站內容（Markdown）
+│   ├── phase/        12 個階段的文章
+│   ├── blog/         寫作攻略
+│   ├── cases/        實戰案例
+│   └── tools/        必學技能
+├── layouts/          Hugo 版型
+├── static/           靜態檔案
+│   ├── cases/        各案例的圖與 PDF
+│   └── tools/        引用驗證工具
+├── paper-mcp/        研究引導 MCP 的 Cloudflare Worker
+├── papers/           範例論文專案與論文產生流程的實驗程式
+├── hugo.toml         網站設定
+└── .github/workflows 部署流程
 ```
 
-## 技術架構
+## 本機預覽
 
-### 設計系統
-
-| 項目 | 規格 |
-|------|------|
-| 畫布 | 10" x 5.625"（16:9） |
-| 主色 | Navy `#0B3C5D` / Teal `#0F9D8A` / Gold `#FFC857` |
-| 字型 | 標題 20-24pt / 內文 10.5-13pt |
-| Header bar | y: 0, h: 0.72" |
-| 內容區域 | y: 0.82" ~ 5.35" |
-| 底部導覽 | y: 5.4", h: 0.225" |
-
-### QA 驗證流程
-
-```
-soffice --convert-to pdf → pdftoppm -jpeg → 逐頁視覺檢查
-```
-
-檢查項目：
-- 文字溢出：所有文字不超出元素邊界
-- 元素重疊：標題與內文不重疊（title/body gap >= 0.08"）
-- 邊距一致：內容在 x: 0.25"~9.75" 範圍內
-- 底部安全：所有內容在 y < 5.35" 以上
-- 中文字型：CJK 字元正確渲染
-
-## 使用方式
-
-### 安裝
+需要 Hugo extended 版，部署流程使用的版本是 0.158.0。
 
 ```bash
-cd ~/projects/ai-paper-workshop
-npm install
+git clone --recurse-submodules https://github.com/ai-cooperation/paperlab.git
+cd paperlab
+hugo server
 ```
 
-### QA 驗證
+## 部署
 
-```bash
-npm run qa           # 需要 LibreOffice + poppler-utils
-```
+推送到 `main` 會觸發 GitHub Actions，以 Hugo 建置後發布到 GitHub Pages，網域為 `paperlab.cooperation.tw`。
 
-## 相依
+## 聯絡
 
-- **Runtime**: Node.js >= 18
-- **npm**: pptxgenjs ^3.12.0
-- **QA tools**: LibreOffice (soffice), poppler-utils (pdftoppm)
-
-## 來源專案
-
-此課程內容從 [NILM_LLM_SETA](https://github.com/AlanChen75/NILM_LLM_SETA) 研究專案的教學需求衍生。
-課程以該專案的 SETA 論文投稿經驗為真實案例貫穿兩天教學。
+- Email：paperlab@cooperation.tw
+- AI Cooperation：<https://cooperation.tw>
