@@ -42,32 +42,6 @@ ai-paper-workshop/
 ├── package.json           # Node.js 專案設定
 ├── .gitignore
 │
-├── src/                   # PPTX 生成原始碼
-│   ├── slide_lib.js       # 共用元件庫（20+ 可重用函數）
-│   ├── gen_day1_full.js   # Day 1 完整課程簡報（67 slides）
-│   ├── gen_day2_full.js   # Day 2 完整課程簡報（73 slides）
-│   ├── gen_course_intro.js # 課程介紹簡報
-│   ├── gen_brand_system.js # 品牌設計系統簡報
-│   ├── gen_day1.js        # Day 1 概要版（早期版本）
-│   ├── gen_day2.js        # Day 2 概要版（早期版本）
-│   ├── gen_color_samples.js # 配色方案樣本
-│   └── gen_color_brand.js  # 品牌配色樣本
-│
-├── docs/                  # 課程規劃文件
-│   ├── 01_complete_workflow.md    # 完整工作流程說明
-│   ├── 02_workshop_course_plan.md # 課程計畫 v2.1（656 行）
-│   ├── 03_evaluation_report.md    # 教學評估報告
-│   └── 04_presentation_outline.md # 簡報大綱
-│
-├── dist/                  # 產出的 PPTX 檔案
-│   ├── Day1_Full_AI研究基礎.pptx  # Day 1 完整版（67 slides, 1.2MB）
-│   ├── Day2_Full_AI研究進階.pptx  # Day 2 完整版（73 slides, 1.3MB）
-│   ├── AI_Research_Workshop_Course_Intro.pptx  # 課程介紹
-│   ├── Day1_AI研究基礎.pptx      # Day 1 概要版
-│   ├── Day2_AI研究進階.pptx      # Day 2 概要版
-│   ├── Color_Brand_Sample.pptx    # 品牌配色
-│   └── Color_Scheme_Samples.pptx  # 配色方案
-│
 ├── scripts/               # 自動化腳本
 │   └── qa-screenshots.sh  # QA 截圖生成腳本
 │
@@ -89,32 +63,10 @@ ai-paper-workshop/
 | 內容區域 | y: 0.82" ~ 5.35" |
 | 底部導覽 | y: 5.4", h: 0.225" |
 
-### slide_lib.js 共用元件（20+ 函數）
-
-| 元件 | 用途 |
-|------|------|
-| `coverSlide` | 封面頁（帶裝飾圓形） |
-| `sectionDivider` | 章節分隔頁（深色背景） |
-| `contentSlide` | 標準內容頁（含 header + nav） |
-| `conceptSlide` | 概念解說頁（標題 + 副標 + 要點） |
-| `stepSlide` | 步驟教學頁（編號 + 標題 + 清單） |
-| `cardsSlide` | 2~3 欄卡片頁 |
-| `tableSlide` | 表格頁 |
-| `codeBox` | 程式碼區塊（深色底 + 語法高亮色） |
-| `infoCard` | 資訊卡片（左側色條 + 標題 + 內文） |
-| `tipBox` | 提示框（淺藍底） |
-| `warnBox` | 警告框（紅色底） |
-| `exerciseSlide` | 實作練習頁 |
-| `compareSlide` | Before/After 比較頁 |
-| `processSteps` | 水平流程步驟 |
-| `keyPointsSlide` | 重點清單頁 |
-| `quoteSlide` | 引言頁 |
-| `closingSlide` | 結尾頁 |
-
 ### QA 驗證流程
 
 ```
-npm run build:all → soffice --convert-to pdf → pdftoppm -jpeg → 逐頁視覺檢查
+soffice --convert-to pdf → pdftoppm -jpeg → 逐頁視覺檢查
 ```
 
 檢查項目：
@@ -131,19 +83,6 @@ npm run build:all → soffice --convert-to pdf → pdftoppm -jpeg → 逐頁視�
 ```bash
 cd ~/projects/ai-paper-workshop
 npm install
-```
-
-### 建置所有簡報
-
-```bash
-npm run build:all
-```
-
-### 建置單天簡報
-
-```bash
-npm run build:day1   # → dist/Day1_Full_AI研究基礎.pptx
-npm run build:day2   # → dist/Day2_Full_AI研究進階.pptx
 ```
 
 ### QA 驗證
